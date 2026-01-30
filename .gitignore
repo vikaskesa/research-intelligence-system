@@ -8,6 +8,6 @@ wheels/
 *.log
 data/pdfs/
 .env
-
+.env.*
 # Virtual environments
 .venv
